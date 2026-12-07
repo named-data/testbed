@@ -74,6 +74,7 @@ globals:
   # Explicitly select the active root; retain additional roots here during rollover.
   ndnd_repo_anchors:
     - anchors/ndn-testbed-root.ndncert.2204.base64
+    - anchors/ndn-testbed-root.ndncert.2612.base64
 
 # Declare variables available for each host
 # You can use lint.py to check variables, their types and
