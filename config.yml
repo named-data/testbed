@@ -131,6 +131,7 @@ globals:
   # Explicitly select the active root; retain additional roots here during rollover.
   ndnd_repo_anchors:
     - anchors/ndn-testbed-root.ndncert.2204.base64
+    - anchors/ndn-testbed-root.ndncert.2612.base64
   ndnd_udp_port: 6364
   ndnd_dv_network: /ndnd
   ndnd_ca_host: UCLA
