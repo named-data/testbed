@@ -154,7 +154,7 @@ services:
       driver: local
 
   ndnd-repo:
-    image: ghcr.io/named-data/ndnd:20261012
+    image: ghcr.io/named-data/ndnd:20261227
     init: true
     volumes:
       - /run/nfd:/run/nfd:ro
@@ -176,7 +176,7 @@ services:
       driver: local
 
   ndnd-merkle:
-    image: ghcr.io/named-data/ndnd:20261012
+    image: ghcr.io/named-data/ndnd:20261227
     pull_policy: always
     profiles: [merkle-log] # selected by config.yml through maintenance
     init: true
